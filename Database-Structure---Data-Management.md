@@ -1,5 +1,3 @@
-# Database Structure / Data Management
-
 # initial dumping ground for ideas.
 
 ## Introduction
