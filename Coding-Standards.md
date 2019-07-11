@@ -1,5 +1,4 @@
-# Coding Standards
-Initial dumping ground for ideas around coding standards
+# Initial dumping ground for ideas around coding standards
 
 ## Import Statements
 * should be sorted in alphabetical order and the from statement should start at column 49
