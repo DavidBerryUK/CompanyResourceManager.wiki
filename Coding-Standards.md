@@ -29,3 +29,13 @@ import ContractListener                         from '@/repositories/contracts/C
 
 ## Class Names
 * Any classes for models should be suffixed with the word Model, e.g. PersonModel, AccountModel
+
+## Model Usage
+### Controllers
+* Must only use Rest models, they should never use Database Entity Models
+### Services
+* Must only return Rest models or specific Service Models
+* May assess Database Entity Models, but never return them
+### Database Project
+* Does not contain any model definition classes
+* May only reference Database Entity Models
