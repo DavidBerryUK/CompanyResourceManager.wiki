@@ -7,13 +7,16 @@ A sample project to explore usage of the following technologies:
 * Entity Framework
 * Fluent Assertions (https://fluentassertions.com/)
 * Fluent Validation (https://fluentvalidation.net/)
-* Rest Api
+* Rest Api (https://en.wikipedia.org/wiki/Representational_state_transfer)
 * Sql Server
-* TypeScript
+* TypeScript (https://www.typescriptlang.org/)
 * Vue (https://vuejs.org/)
 * Vuetify (https://vuetifyjs.com/)
-* Jest
-* sass
+* Jest (https://jestjs.io/)
+* sass (https://sass-lang.com/)
+* npm (https://www.npmjs.com/)
+* nuget (https://www.nuget.org/)
+
 
 ## Goals
 
