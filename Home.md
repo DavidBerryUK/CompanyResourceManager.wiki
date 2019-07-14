@@ -5,11 +5,13 @@ A sample project to explore usage of the following technologies:
 ## Technology
 * .Net Core
 * Entity Framework
+* Fluent Assertions (https://fluentassertions.com/)
+* Fluent Validation (https://fluentvalidation.net/)
 * Rest Api
 * Sql Server
 * TypeScript
-* Vue
-* Vuetify
+* Vue (https://vuejs.org/)
+* Vuetify (https://vuetifyjs.com/)
 * Jest
 * sass
 
