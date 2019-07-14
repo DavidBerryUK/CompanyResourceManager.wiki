@@ -10,6 +10,11 @@ import Component                                from "vue-class-component";
 import ContractListener                         from '@/repositories/contracts/ContractListener';
 ```
 
+## API
+* Use asynchronous programming
+* Validate methods parameters immediately, validating against nulls and appropriate values
+* Use swagger  (https://swagger.io/)
+
 ## .Vue files
 * Should not contain any code blocks, very small portions of inline code are acceptable, but preference should be given to moving code into a function
 * Should not contain any style info
