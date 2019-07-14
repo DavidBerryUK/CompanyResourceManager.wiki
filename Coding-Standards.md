@@ -39,3 +39,23 @@ import ContractListener                         from '@/repositories/contracts/C
 ### Database Project
 * Does not contain any model definition classes
 * May only reference Database Entity Models
+
+## Parameter Validation
+The parameters to any public method should be validated for invalid values. This ensures that errors are raised early. Raising errors early provides clarity in the event of a application failure.
+
+```c
+        public async Task<BaseItemResponse<PersonExtended>> Update(Guid personId, PersonExtended person)
+        {
+            //
+            // Validate Input Parameters
+            //
+            if (personId == Guid.Empty)
+            {
+                throw new ArgumentException($"{nameof(personId)} can not be blank");
+            }
+
+            if (person == null)
+            {
+                throw new ArgumentNullException(nameof(person));
+            }
+```
